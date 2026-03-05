@@ -5,10 +5,10 @@
 #game = input ("what is your favorite game")
 
 hello
-what is your namethamer
+what is your name thamer
 how old are you?16
 what is your cityryadh
-what is your favorite gamecode
+what is your favorite game code
 
 
 
